@@ -5,7 +5,7 @@ This folder contains the complete static website source and the project media us
 - Live portfolio: https://vnksharma16-a11y.github.io/design-portfolio/
 - GitHub repository: https://github.com/vnksharma16-a11y/design-portfolio
 - FENCO website designed by Vinayak: https://fenco.in/
-- Contact: +91 7014021531 · vnksharma13@gmail.com
+- Contact: +91 7014021531 · +91 9887371531 · vnksharma13@gmail.com · vnksharma555@gmail.com
 
 ## How to open
 

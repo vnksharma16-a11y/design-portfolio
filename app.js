@@ -310,7 +310,7 @@ const miniAnswers = {
   services: ['Vinayak works on logos and brand identities, websites, social visuals and AI-assisted creative work. Tell him what you’re building and he’ll help define the right scope.', '#services', 'Explore the services ↗'],
   projects: ['Explore FENCO’s full logo design and showcase, SIEGER’s logo redraw, Charm U.S and Ayurvaidya. The Films section includes the Begun Online and KleanDiet ads, plus a self-initiated Westside sale concept—not a brand deal.', '#work', 'Explore the selected projects ↗'],
   about: ['Vinayak is a graphic designer and engineer based in Jaipur. He brings a visual eye and a builder’s mindset to brands and interactive experiences.', '#about', 'Meet Vinayak ↗'],
-  contact: ['Have a project in mind? Call +91 7014021531, email vnksharma13@gmail.com or use the short brief below. Include your brand, deliverables, timeline and budget so the conversation can start in the right place.', '#contact', 'Start a project ↗']
+  contact: ['Have a project in mind? Call +91 7014021531 or +91 9887371531, email vnksharma13@gmail.com or vnksharma555@gmail.com, or use the short brief below. Include your brand, deliverables, timeline and budget so the conversation can start in the right place.', '#contact', 'Start a project ↗']
 };
 $$('[data-mini-question]').forEach(b => b.addEventListener('click', () => {
   const [answer, href, text] = miniAnswers[b.dataset.miniQuestion];
