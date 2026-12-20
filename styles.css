@@ -382,6 +382,7 @@ form .btn{width:100%;margin:8px 0 14px}
 .footer>span,.footer>a:last-child{font:10px var(--mono);letter-spacing:.1em;color:var(--muted)}
 .footer>a:last-child:hover{color:var(--gold-hi)}
 .footer-mark{display:inline-grid;place-items:center;width:26px;height:26px;border:1px solid var(--ember);border-radius:50%;color:var(--ember);font:700 11px var(--sans);margin-left:9px}
+.project-grid>#fenco{order:-3}.project-grid>#gyandeep{order:-2}.project-grid>#ayurvaidya{order:-1}.gyandeep-media{background:radial-gradient(ellipse at 50% 45%,#f0e7d8 0%,#d9cbb6 100%);color:#18345a;display:flex;align-items:center;justify-content:center;flex-direction:column}.gyandeep-type{font:500 clamp(37px,5vw,67px)/.93 'Instrument Serif',serif;letter-spacing:-.045em;text-align:center;position:relative;z-index:1}.gyandeep-type em{font-style:italic;color:#a55535}.gyandeep-thread{position:absolute;width:110%;height:2px;background:#245c9a;transform:rotate(-33deg);opacity:.4;top:52%;left:-5%;box-shadow:0 0 0 1px #245c9a22}
 
 /* ---------- Mini-V launcher + panel ---------- */
 .mini-launcher{position:fixed;z-index:60;bottom:20px;right:22px;border:1px solid var(--line-2);border-radius:50px;background:rgba(23,21,17,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ivory);display:flex;align-items:center;padding:4px 20px 4px 4px;box-shadow:0 14px 40px rgba(0,0,0,.5);gap:10px;font-size:11px;font-weight:600;transition:transform .5s var(--ease-out),border-color .4s;animation:launcherIn 1s 2.2s var(--ease-out) both}
